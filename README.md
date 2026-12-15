@@ -20,7 +20,7 @@ In particular, the following topics are covered:
 3. [Consensus, FLP, and Paxos](lectures/lecture3.pdf)
 4. [Byzantine failures](lectures/lecture4.pdf)
 5. [Replicated state machines](lectures/lecture5.pdf)
-6. Distributed ledgers
+6. [Distributed ledgers](lectures/lecture6.pdf)
 7. Digital wallets, smart contracts and privacy
 8. Decentralized finance and cryptocurrencies
 9. Decentralized storage and compute
@@ -41,5 +41,6 @@ Paper-and-pen exercises, for the sessions that are not a practical.
 
 3. [Consensus, FLP, and Paxos](exercices/lecture3.pdf)
 4. [Byzantine failures](exercices/lecture4.pdf)
+6. [Distributed ledgers](exercices/lecture6.pdf)
 
 The practicals (programming) are in `practicals/`, and the paper-and-pen exercises in `exercices/`.
